@@ -13,7 +13,7 @@
 
 ## Overview
 
-Upload a resume PDF, add a job description, and review an AI-generated analysis. The FastAPI service extracts and chunks resume text, indexes it for retrieval, and uses that context when analyzing a role.
+Upload a resume PDF, add a job description, and review an analysis. The FastAPI service extracts and chunks resume text, indexes it for retrieval, and uses that context when analyzing a role.
 
 ## Request flow
 
